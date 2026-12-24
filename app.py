@@ -18,7 +18,7 @@ except ImportError:
 # CSV 두 파일을 app.py와 같은 폴더에 두면 자동으로 읽습니다.
 # --------------------------------------------------
 st.set_page_config(
-    page_title="자동차 사건·미세먼지 상관관계 분석",
+    page_title="섹스머신과 모은찬의 성관계 분석",
     page_icon="📊",
     layout="wide",
 )
